@@ -2,7 +2,7 @@
   "name": "furlpay-solana-actions-template",
   "version": "0.1.0",
   "private": true,
-  "description": "Production-ready Solana Actions & Blinks checkout template (Next.js) — shareable payment links that unfurl into signable widgets on X, Discord, and any Blink client.",
+  "description": "Production-ready Solana Actions & Blinks checkout template (Next.js) \u00e2\u20ac\u201d shareable payment links that unfurl into signable widgets on X, Discord, and any Blink client.",
   "license": "MIT",
   "homepage": "https://github.com/FurlPay/furlpay-solana-actions-template#readme",
   "repository": {
@@ -19,16 +19,16 @@
     "@solana/actions": "^1.6.6",
     "@solana/spl-token": "^0.4.9",
     "@solana/web3.js": "^1.98.0",
-    "next": "^14.2.35",
-    "react": "18.3.1",
-    "react-dom": "18.3.1"
+    "next": "^16.3.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "20.14.10",
-    "@types/react": "18.3.3",
+    "@types/react": "^19.0.0",
     "typescript": "5.5.3"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.9.0"
   }
 }
