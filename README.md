@@ -5,7 +5,6 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
 
-[![CI](https://github.com/FurlPay/furlpay-solana-actions-template/actions/workflows/ci.yml/badge.svg)](https://github.com/FurlPay/furlpay-solana-actions-template/actions)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 A production-ready **Solana Actions & Blinks** checkout template built on
