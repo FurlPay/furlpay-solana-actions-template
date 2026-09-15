@@ -19,9 +19,11 @@ export const OPTIONS = async () => new Response(null, { headers });
 // GET /api/actions/pay/[orderId] — metadata used to render the Blink widget.
 export const GET = async (
   req: Request,
-  { params }: { params: { orderId: string } }
+  // Next 15 made route-handler `params` a Promise (async request APIs).
+  { params }: { params: Promise<{ orderId: string }> }
 ) => {
-  const order = getOrder(params.orderId);
+  const { orderId } = await params;
+  const order = getOrder(orderId);
   const base = new URL(req.url).origin;
   const price = order.amountUsd.toFixed(2);
 
@@ -53,7 +55,7 @@ export const GET = async (
 // POST /api/actions/pay/[orderId] — return the serialized transaction to sign.
 export const POST = async (
   req: Request,
-  { params }: { params: { orderId: string } }
+  { params }: { params: Promise<{ orderId: string }> }
 ) => {
   try {
     const body: ActionPostRequest = await req.json();
@@ -78,7 +80,8 @@ export const POST = async (
       );
     }
 
-    const order = getOrder(params.orderId);
+    const { orderId } = await params;
+    const order = getOrder(orderId);
     const transaction = buildPaymentTransaction({
       payer,
       amountUsd: order.amountUsd,
